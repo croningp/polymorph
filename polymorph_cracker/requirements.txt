@@ -1,0 +1,15 @@
+pyserial==3.4.0
+numpy
+scipy
+seabreeze
+opencv-python
+RPi.GPIO==0.7.0
+json-rpc==1.13.0
+
+git+https://github.com/croningp/pycont
+git+https://github.com/croningp/commanduino
+git+ssh://git@gitlab.com/croningroup/chemputer/commanduinolabware.git
+git+ssh://git@gitlab.com/croningroup/personal/hmm/advionwrapper.git
+git+ssh://git@gitlab.com/croningroup/chemputer/analyticallabware.git
+git+ssh://git@gitlab.com/croningroup/chemputer/seriallabware.git
+git+ssh://git@gitlab.com:croningroup/chemobot/modularwheelplatform.git

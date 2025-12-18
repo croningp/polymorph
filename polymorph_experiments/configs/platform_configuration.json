@@ -1,0 +1,198 @@
+{
+    "modules": ["commanduino", "triconts"],
+    "commanduino": {
+        "ios": [
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM0"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM1"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM3"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM4"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM5"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM6"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM7"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM8"
+            },
+            {
+                "type": "serial",
+                "port": "/dev/ttyACM9"
+            }
+        ],
+        "devices": {
+            "y_motor_2": {
+                "command_id": "X1",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": false,
+                    "enabled_acceleration": false,
+                    "speed": 5000,
+                    "max_speed": 5000,
+                    "homing_speed": 5000,
+                    "acceleration": 500
+                }
+            },
+            "y_motor_1": {
+                "command_id": "Y1",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": false,
+                    "enabled_acceleration": false,
+                    "speed": 5000,
+                    "max_speed": 5000,
+                    "homing_speed": 5000,
+                    "acceleration": 500
+                }
+            },
+            "gripper_motor": {
+                "command_id": "Z1",
+                "config": {
+                    "reverted_switch": true, 
+                    "reverted_direction": false,
+                    "enabled_acceleration": false,
+                    "speed": 3000,
+                    "max_speed": 5000,
+                    "homing_speed": 5000,
+                    "acceleration": 500
+                }
+            },
+
+            "x_motor": {
+                "command_id": "E01",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": true,
+                    "enabled_acceleration": false,
+                    "speed": 25000,
+                    "max_speed": 25000,
+                    "homing_speed": 25000,
+                    "acceleration": 1000
+                }
+            },
+            "z_motor": {
+                "command_id": "E11",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": true,
+                    "enabled_acceleration": false,
+                    "speed": 5000,
+                    "max_speed": 5000,
+                    "homing_speed": 5000,
+                    "acceleration": 1000
+                }
+            },
+            "stirring_h": {
+                "command_id": "X2",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": false,
+                    "enabled_acceleration": false,
+                    "speed": 25000,
+                    "max_speed": 25000,
+                    "homing_speed": 25000
+                }
+            },
+            "wheel": {
+                "command_id": "Y2",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": false,
+                    "enabled_acceleration": true,
+                    "speed": 25000,
+                    "max_speed": 25000,
+                    "homing_speed": 2500
+                }
+            },
+            "stirring_v": {
+                "command_id": "Z2",
+                "config": {
+                    "reverted_switch": true,
+                    "reverted_direction": false,
+                    "enabled_acceleration": false,
+                    "speed": 10000,
+                    "max_speed": 30000,
+                    "homing_speed": 30000
+                }
+            },
+            "stir_fan": {
+                "command_id": "A2_2"
+                    
+            },
+            "wash_fan": {
+                "command_id": "A2_3"
+            },
+            "lights": {
+                "command_id": "A2_1"
+                    
+            }
+        }
+    },
+    "triconts": {
+        "io": {
+            "port": "/dev/ttyUSB0",
+            "baudrate": 9600,
+            "timeout": 1
+        },
+        "default": {
+            "volume": 5,
+            "micro_step_mode": 2,
+            "top_velocity": 8000,
+            "initialize_valve_position": "I"
+        },
+        "pumps": {
+            "organic": {
+                "switch": "0",
+                "volume": 1
+            },
+            "acetonitrile": {
+                "switch": "1",
+                "volume": 0.5
+            },
+            "methanol": {
+                "switch": "2",
+                "volume": 0.5
+            },
+            "ethanol": {
+                "switch": "3",
+                "volume": 0.5
+            },
+            "tetrahydrofuran": {
+                "switch": "4",
+                "volume": 0.5
+            },
+            "ether": {
+                "switch": "5",
+                "volume": 5
+            },
+            "toluene": {
+                "switch": "6",
+                "volume": 5
+            },
+            "wash": {
+                "switch": "7",
+                "volume": 5         
+
+            }
+        }
+    }
+}

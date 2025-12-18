@@ -1,0 +1,7 @@
+Notes for positions on the Pol_C platform:
+- Z-motor from its home position to the level of a vial on the wheel is 27500
+- Gripper arms need to move +150 from rest to grab a vial
+- From both home positions to Y_axis motors need to move 1000 steps to reach the position
+over the vial
+- X_motor from home must move to position 121500 to be directly over the wheel vial position
+

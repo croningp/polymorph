@@ -1,0 +1,89 @@
+{
+    "storage": {
+        "root": "./simulation_data",
+        "gen_zfill": 2,
+        "rxn_zfill": 4
+    },
+    "experiment": {
+        "organic": 1,
+        "volume": 1.5,
+        "solvents": [
+            "tetrahydrofuran",
+            "ethanol",
+            "acetonitrile"
+        ],
+        "gen_size": 24,
+        "repeats": 2
+    },
+    "detectors": {
+        "general": {
+            "name": "crystal",
+            "thing_classes": [
+                "crystal"
+            ],
+            "annotations_filename": "crystal-v1.json",
+            "directory": "/mnt/orkney/Clusters/crystal-vision/training/things/crystal",
+            "min_score": 0.1
+        },
+        "specific": {
+            "name": "polymorph",
+            "annotations_filename": "annotations-v1.json",
+            "thing_classes": [],
+            "directory": "/mnt/orkney/Clusters/crystal-vision/training/things/ROY-BO",
+            "min_score": 0.7
+        }
+    },
+    "strategy": {
+        "name": "exploration",
+        "params": {
+            "mc_samples": 32,
+            "num_restarts": 8,
+            "raw_samples": 32
+        },
+        "end_condition": {
+            "generation": 10
+        }
+    },
+    "simulation": {
+        "OP": {
+            "mean": null,
+            "cov": null,
+            "nucleation_size": null,
+            "growth_constant": null,
+            "molar_volume": null,
+            "interfacial_energy": null,
+            "saturation_scale": null,
+            "rate_constant": null
+        },
+        "YN": {
+            "mean": null,
+            "cov": null,
+            "nucleation_size": null,
+            "growth_constant": null,
+            "molar_volume": null,
+            "interfacial_energy": null,
+            "saturation_scale": null,
+            "rate_constant": null
+        },
+        "ON": {
+            "mean": null,
+            "cov": null,
+            "nucleation_size": null,
+            "growth_constant": null,
+            "molar_volume": null,
+            "interfacial_energy": null,
+            "saturation_scale": null,
+            "rate_constant": null
+        },
+        "Y": {
+            "mean": null,
+            "cov": null,
+            "nucleation_size": null,
+            "growth_constant": null,
+            "molar_volume": null,
+            "interfacial_energy": null,
+            "saturation_scale": null,
+            "rate_constant": null
+        }
+    }
+}

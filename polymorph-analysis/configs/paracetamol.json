@@ -1,0 +1,39 @@
+{
+    "storage": {
+        "root": "U:\\Clusters\\polymorph-cracker\\runs\\paracetamol",
+        "gen_zfill": 2,
+        "rxn_zfill": 4
+    },
+    "experiment": {
+        "organic": 1,
+        "volume": 1.5,
+        "solvents": ["tetrahydrofuran", "isopropylalcohol", "acetonitrile", "methanol"],
+        "generations": 20,
+        "gen_size": 24,
+        "repeats": 2
+    },
+    "detectors": {
+        "general": {
+            "name": "crystal",
+            "thing_classes": ["crystal"],
+            "directory":  "/mnt/orkney/Clusters/crystal-vision/training/things/ROY2",
+            "min_score":  0.1
+        },
+        "specific": {
+            "name": "polymorph",
+            "annotations_filename": "paracetamol-v1.json",
+            "thing_classes": [],
+            "directory":  "/mnt/orkney/Clusters/crystal-vision/training/things/paracetamol",
+            "min_score": 0.95
+        }
+    },
+    "strategy": {
+        "name": "exploration",
+        "params": {
+            "mc_samples": 128,
+            "num_restarts": 32,
+            "raw_samples": 1024
+        }
+    },
+    "simulation": false
+}
